@@ -1,23 +1,27 @@
+MysteryGPT – AI Mystery & Detective Story Generator
 
-# MysteryGPT – AI Mystery Story Generator
+MysteryGPT is an AI-powered mystery and detective story generator developed as part of the Prodigy Infotech Generative AI Internship.
 
-## About the Project
+The project uses a GPT-2 language model fine-tuned on a custom mystery and detective story dataset to generate creative story continuations through an interactive Streamlit web application.
 
-MysteryGPT is an AI-powered mystery and detective story
-generator developed as part of the Prodigy Infotech
-Generative AI Internship.
+## Application Preview
 
-It uses GPT-2, fine-tuned on a custom collection of
-original mystery and detective stories.
+Home Interface
+
+"MysteryGPT Home Interface" (screenshots/mysterygpt-home.png)
+
+Generated Story
+
+"MysteryGPT Generated Story" (screenshots/mysterygpt-output.png)
 
 ## Features
 
-- Custom mystery story dataset
-- GPT-2 fine-tuning
+- Custom mystery and detective story dataset
+- GPT-2 model fine-tuning
 - AI-generated story continuations
 - Adjustable text generation settings
-- Streamlit web interface
-- Story download functionality
+- Interactive Streamlit interface
+- Generated story download functionality
 
 ## Technologies Used
 
@@ -31,50 +35,71 @@ original mystery and detective stories.
 ## Project Structure
 
 PRODIGY_GA_01/
+│
 ├── data/
 │   └── train.txt
+│
+├── screenshots/
+│   ├── mysterygpt-home.png
+│   └── mysterygpt-output.png
+│
+├── app.py
 ├── train.py
 ├── generate.py
-├── app.py
 ├── requirements.txt
+├── README.md
 └── .gitignore
 
-## Installation
+## Installation and Setup
 
-Create and activate a virtual environment:
+1. Clone the repository
+
+git clone https://github.com/eerumishaikh25-byte/PRODIGY_GA_01.git
+cd PRODIGY_GA_01
+
+2. Create a virtual environment
 
 python -m venv .venv
 
-Install the dependencies:
+3. Activate the environment
+
+Windows PowerShell:
+
+.\.venv\Scripts\Activate.ps1
+
+4. Install dependencies
 
 python -m pip install -r requirements.txt
 
-## Training
+## Model Training
 
-Run:
+Train the GPT-2 model using the custom dataset:
 
 python train.py
 
-The trained model is saved locally in mystery_gpt2/.
+The trained model is saved locally in the "mystery_gpt2/" directory.
+
+Note: The trained model files are not included in this GitHub repository. Run the training script before using the application on a fresh installation.
 
 ## Run Story Generation
 
 python generate.py
 
-## Run the Web Application
+## Launch the Streamlit Application
 
 python -m streamlit run app.py
 
-Note: The model must be trained locally before
-running the generation script or application.
+Open the local URL displayed in your terminal to access MysteryGPT.
 
-## Internship
+## Internship Details
 
-Organization: Prodigy Infotech
+- Organization: Prodigy Infotech
+- Internship Track: Generative AI
+- Task Code: PRODIGY_GA_01
+- Project: MysteryGPT – AI Mystery & Detective Story Generator
 
-Track: Generative AI
 
-Task: PRODIGY_GA_01
+
 
 ## Project Status
 
