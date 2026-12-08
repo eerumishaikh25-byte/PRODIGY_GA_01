@@ -6,13 +6,13 @@ The project uses a GPT-2 language model fine-tuned on a custom mystery and detec
 
 ## Application Preview
 
-Home Interface
+## Home Interface
 
-"MysteryGPT Home Interface" (screenshots/mysterygpt-home.png)
+![MysteryGPT Home Interface] (screenshots/mysterygpt-home.png)
 
-Generated Story
+## Generated Story
 
-"MysteryGPT Generated Story" (screenshots/mysterygpt-output.png)
+!["MysteryGPT Generated Story] (screenshots/mysterygpt-output.png)
 
 ## Features
 
